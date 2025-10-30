@@ -1,0 +1,5 @@
+{
+  "name": "Local DB AI Assistant",
+  "description": "An application to connect to a local PostgreSQL database, manage tables, and use a local LLM (via LMStudio) to translate natural language questions into SQL queries to retrieve data.",
+  "requestFramePermissions": []
+}
