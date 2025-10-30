@@ -1,8 +1,8 @@
 # Local PostgreSQL LLM Assistant
 
 This project lets you explore a PostgreSQL database that is running locally (for example inside Docker) by turning natural language requests into SQL with a model hosted in LM Studio. The React frontend talks to a lightweight Node/Express backend that
-1. connects to your database safely, retrieves table metadata, and executes read-only queries, and
-2. proxies requests to the LM Studio HTTP API so the browser never has to deal with CORS or API details.
+1. Connects to your database safely, retrieves table metadata, and executes read-only queries.
+2. Proxies requests to the LM Studio HTTP API so the browser never has to deal with CORS or API details.
 
 ## Requirements
 - Node.js 18 or newer
